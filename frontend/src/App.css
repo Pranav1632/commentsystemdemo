@@ -245,8 +245,7 @@
     padding: 1rem 0.75rem 2rem;
   }
 
-  .map-canvas,
-  .map-status {
+  .map-canvas {
     height: 190px;
   }
 }

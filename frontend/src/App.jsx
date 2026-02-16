@@ -7,7 +7,7 @@ import LeafletMapView from "./components/LeafletMapView";
 import "./App.css";
 
 const LOCATION_ID = "demo-location";
-const MAP_CENTER = [40.7128, -74.006];
+const MAP_CENTER = [18.5204, 73.8567];
 
 const readUserFromStorage = () => {
   try {
