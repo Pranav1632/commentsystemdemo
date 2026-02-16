@@ -1,4 +1,5 @@
-﻿# GeoTalk Comment System (MERN + Leaflet)
+﻿# GeoTalk Comment System (MERN + Leaflet) For Understanding Purpose
+
 
 GeoTalk is a basic MERN app that shows an OpenStreetMap map (via Leaflet) and a YouTube-style comment section below it.
 
