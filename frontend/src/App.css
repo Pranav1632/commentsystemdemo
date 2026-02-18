@@ -31,9 +31,36 @@
   overflow: hidden;
 }
 
+.map-label {
+  margin-top: 1rem;
+}
+
+.map-label h3 {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #e5f0f4;
+  letter-spacing: 0.02em;
+}
+
+.map-label-google {
+  margin-top: 1.2rem;
+}
+
 .map-canvas {
   width: 100%;
   height: 260px;
+  border: 0;
+  display: block;
+}
+
+.map-fallback {
+  height: 260px;
+  display: grid;
+  place-items: center;
+  padding: 0 1rem;
+  text-align: center;
+  color: #d0e2ea;
+  font-size: 0.92rem;
 }
 
 .auth-card {
@@ -246,6 +273,10 @@
   }
 
   .map-canvas {
+    height: 190px;
+  }
+
+  .map-fallback {
     height: 190px;
   }
 }

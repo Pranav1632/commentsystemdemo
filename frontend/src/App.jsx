@@ -3,6 +3,7 @@ import AuthPanel from "./components/AuthPanel";
 import CommentForm from "./components/CommentForm";
 import CommentList from "./components/CommentList";
 import CommentSummary from "./components/CommentSummary";
+import GoogleMapView from "./components/GoogleMapView";
 import LeafletMapView from "./components/LeafletMapView";
 import "./App.css";
 
@@ -42,11 +43,19 @@ function App() {
           <h1>GeoTalk</h1>
           <p>Community comments around this map point</p>
         </div>
+
+        <div className="map-label">
+          <h3>Leaflet (OpenStreetMap)</h3>
+        </div>
         <div className="map-shell">
-          <LeafletMapView
-            center={MAP_CENTER}
-            zoom={13}
-          />
+          <LeafletMapView center={MAP_CENTER} zoom={13} />
+        </div>
+
+        <div className="map-label map-label-google">
+          <h3>Google Maps</h3>
+        </div>
+        <div className="map-shell">
+          <GoogleMapView center={MAP_CENTER} zoom={13} />
         </div>
       </section>
 
